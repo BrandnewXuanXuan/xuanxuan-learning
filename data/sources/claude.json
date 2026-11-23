@@ -1,6 +1,48 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "items": [
+  {
+   "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+   "feed": "claude-dev",
+   "seen": "2026-11-23",
+   "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+   "summary": "Claude Docs is a doc editor that you, your teammates, and Claude all work in together. The interesting part is that a Claude session anywhere, from chat to Claude Code, can open the same doc and read, write, and comment in it live, right next to you. We released Docs on September 16, 2026. This post",
+   "date": "2026-11-17",
+   "category": "Best practices",
+   "status": "new",
+   "topic": null,
+   "priority": null,
+   "lesson": null,
+   "reason": ""
+  },
+  {
+   "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+   "feed": "claude-blog",
+   "seen": "2026-11-23",
+   "title": "Linked billing on the Claude Platform",
+   "summary": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+   "date": "2026-11-17",
+   "category": "Insights",
+   "status": "new",
+   "topic": null,
+   "priority": null,
+   "lesson": null,
+   "reason": ""
+  },
+  {
+   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+   "feed": "claude-dev",
+   "seen": "2026-11-23",
+   "title": "How the Claude Code team thinks about verification",
+   "summary": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+   "date": "2026-11-16",
+   "category": "Best practices",
+   "status": "new",
+   "topic": null,
+   "priority": null,
+   "lesson": null,
+   "reason": ""
+  },
   {
    "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
    "feed": "claude-blog",
