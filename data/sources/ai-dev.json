@@ -1,6 +1,6 @@
 {
  "domain": "ai-dev",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "statuses": {
   "new": "剛加入、尚未分類",
   "todo": "要學（topic 主題、priority 1 核心／2 延伸）",
@@ -502,7 +502,8 @@
    "topic": "product",
    "priority": 2,
    "lesson": null,
-   "reason": "要學：參考大廠設計規範做頁面與按鈕"
+   "reason": "要學：參考大廠設計規範做頁面與按鈕",
+   "changed": "2026-11-26"
   },
   {
    "url": "https://datawhalechina.github.io/easy-vibe/zh-tw/stage-2/frontend/modern-component-library/",
@@ -2758,8 +2759,8 @@
  "watch": {
   "easy-vibe": {
    "repo": "datawhalechina/easy-vibe",
-   "last": "f2239c67052b6ad9ae3e72bc6b7a76f3c903cf64",
-   "checked": "2026-11-23"
+   "last": "3488e2538a78fff49ebcab46bbd2dae117976077",
+   "checked": "2026-11-30"
   }
  }
 }
