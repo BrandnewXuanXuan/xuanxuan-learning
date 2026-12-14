@@ -1,6 +1,6 @@
 {
  "domain": "ai-dev",
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "statuses": {
   "new": "剛加入、尚未分類",
   "todo": "要學（topic 主題、priority 1 核心／2 延伸）",
@@ -2760,7 +2760,7 @@
   "easy-vibe": {
    "repo": "datawhalechina/easy-vibe",
    "last": "3488e2538a78fff49ebcab46bbd2dae117976077",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
   }
  }
 }
